@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pramisha Subedi</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="pramishajpg.jpg">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: navy; /* header background */
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Name style: white on navy header */
+        header h1 {
+            font-family: 'Times New Roman', serif;
+            color: white;
+            margin: 0;
+        }
+
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        /* All section headers navy */
+        h2 {
+            color: navy;
+            border-bottom: 2px solid navy;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid navy; /* navy lines */
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+
+        ol, ul {
+            padding-left: 20px;
+        }
+
+        dt {
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* Profile Photo */
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid navy; /* navy circular frame */
+            background-color: white;
+            display: block;
+            margin: 20px auto;
+            object-fit: cover;
+        }
+
+        /* Form Styles */
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid navy; /* navy border */
+            border-radius: 5px;
+        }
+
+        form button {
+            background-color: navy;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background-color: #000066;
+        }
+
+        /* Responsive */
+        @media screen and (max-width: 600px) {
+            .profile-photo {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container"></div>
+        <img src="pramishajpg.jpg" alt="Profile Photo" class="profile-photo">
+         <h1 class="name-title">Pramisha Subedi</h1>
+    </header>
+
+
+    <main>
+
+        <!-- Personal Info -->
+        <section>
+            <h2>Personal Information</h2>
+            <p><strong>Full Name:</strong> Pramisha Subedi</p>
+            <p><strong>Email Address:</strong> pramishasubedi3@gmail.com</p>
+            <p><strong>Phone Number:</strong> +977 9749469214</p>
+            <p><strong>Address:</strong> Kathmandu, Nepal</p>
+        </section>
+
+        <!-- Career Objective -->
+        <section>
+            <h2>Career Objective</h2>
+            <p>To secure a challenging position in a reputable organization where I can utilize my skills, learn continuously, and contribute to the growth of the organization.</p>
+        </section>
+
+        <!-- Education -->
+        <section>
+            <h2>Education</h2>
+            <table>
+                <tr class="table-header"></tr>
+                <tr>
+                    <th>School/College Name</th>
+                    <th>Level</th>
+                    <th>Year of Study</th>
+                    <th>Major Subject</th>
+                </tr>
+                <tr>
+                    <td>Kathmandu Engineering College</td>
+                    <td>Bachelor</td>
+                    <td>2023-2027</td>
+                    <td>Computer Engineering</td>
+                </tr>
+                <tr>
+                    <td>Kathmandu Model College</td>
+                    <td>+2</td>
+                    <td>2023</td>
+                    <td>Science</td>
+                </tr>
+                 <tr>
+                    <td>Learning Realm International </td>
+                    <td> SEE </td>
+                    <td>2021</td>
+                    <td>Schooling</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Skills -->
+        <section>
+            <h2>Skills</h2>
+            <ol>
+                <li>HTML, CSS, JavaScript</li>
+                <li>Python Programming</li>
+                <li>Graphic Design</li>
+            </ol>
+        </section>
+
+        <!-- Projects / Experience -->
+        <section>
+            <h2>Projects / Experience</h2>
+            <dl>
+                <dt>HTML & CSS Practice</dt>
+                <dd>Description: Created simple webpages to practice HTML and CSS styling.</dd>
+                <dd>Role: Self-practice</dd>
+
+                <dt>Python Basics</dt>
+                <dd>Description: Tried small Python programs to learn programming concepts.</dd>
+                <dd>Role: Self-practice</dd>
+            </dl>
+        </section>
+
+        <!-- Hobbies & Interests -->
+        <section>
+            <h2>Hobbies & Interests</h2>
+            <ul>
+                <li>Reading</li>
+                <li>Traveling</li>
+                <li>Coding</li>
+                <li>Social Work</li>
+            </ul>
+        </section>
+
+        <!-- Languages -->
+        <section>
+            <h2>Languages</h2>
+            <ul>
+                <li>Nepali</li>
+                <li>English</li>
+                <li>Hindi</li>
+            </ul>
+        </section>
+
+        <!-- Response Form -->
+        <section>
+            <h2>Contact Me</h2>
+            <form action="#" method="post">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" required><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br>
+
+                <label for="phone">Phone Number:</label><br>
+                <input type="number" id="phone" name="phone" required><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" required></textarea><br>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+    </main>
+
+</body>
+</html>
